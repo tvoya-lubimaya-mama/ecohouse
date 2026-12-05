@@ -1060,3 +1060,663 @@ footer {
 }
 
 /* КОНЕЦ ФУТЕРА */
+
+
+/* АДАПТИВ */
+@media (max-width: 1200px) {
+    .main-container {
+        max-width: 100%;
+        padding: 0 24px;
+    }
+
+    /* Баннер */
+    .main-banner {
+        padding-top: 200px;
+        width: 100%;
+    }
+    .main-banner h1 {
+        font-size: 52px;
+    }
+    .main-banner p {
+        width: 100%;
+        max-width: 550px;
+    }
+
+    /* Преимущества */
+    .block1-cards {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 24px;
+    }
+    .block1-card {
+        width: calc(50% - 12px);
+    }
+    .block1-card:nth-child(3) {
+        width: 100%;
+        max-width: 390px;
+    }
+    .block1-bar {
+        width: 100%;
+    }
+
+    /* Каталог */
+    .block2-cards {
+        justify-content: center;
+    }
+    .block2-cad {
+        width: calc(50% - 15px);
+    }
+    .cad-photo img:first-child {
+        width: 100%;
+    }
+
+    /* Партнёры */
+    .block3-cards {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 20px;
+    }
+    .block3-card {
+        width: calc(33.333% - 14px);
+    }
+
+    /* Отзывы */
+    .review p {
+        width: 100%;
+        max-width: 760px;
+    }
+    .review {
+        padding: 60px 80px;
+    }
+
+    /* Форма */
+    .block5 {
+        padding: 100px 0;
+        gap: 30px;
+    }
+    .block5-text {
+        width: 100%;
+        max-width: 520px;
+    }
+    .block5 form {
+        width: 100%;
+        max-width: 440px;
+    }
+
+    /* Контакты */
+    .block6-info {
+        align-items: stretch;
+    }
+    .block6-text {
+        width: 380px;
+    }
+    .block6-map {
+        height: 100%;
+        min-height: 420px;
+        object-fit: cover;
+    }
+
+    /* Футер */
+    .foot {
+        flex-wrap: wrap;
+        gap: 40px 30px;
+    }
+    .f1 {
+        width: calc(50% - 15px);
+    }
+}
+
+
+@media (max-width: 992px) {
+    /* Заголовки */
+    .title {
+        font-size: 36px;
+        padding-top: 70px;
+    }
+
+    /* Хедер */
+    nav {
+        gap: 18px;
+    }
+    nav a,
+    .tel {
+        font-size: 16px;
+    }
+    .logo {
+        width: 120px;
+    }
+
+    /* Баннер */
+    .banner {
+        height: 700px;
+    }
+    .main-banner {
+        padding-top: 160px;
+        gap: 20px;
+    }
+    .main-banner h1 {
+        font-size: 44px;
+    }
+    .main-banner p {
+        font-size: 18px;
+    }
+
+    /* Преимущества */
+    .block1-card {
+        width: 100%;
+        max-width: 100%;
+    }
+    .block1-card:nth-child(3) {
+        max-width: 100%;
+    }
+
+    /* Каталог */
+    .block2-cad {
+        width: calc(50% - 15px);
+    }
+
+    /* Отзывы */
+    .review {
+        padding: 50px 60px;
+    }
+    .review p {
+        font-size: 19px;
+    }
+    .review::before {
+        font-size: 90px;
+    }
+
+    /* Форма */
+    .block5 {
+        flex-direction: column;
+        padding: 80px 0;
+    }
+    .block5-text,
+    .block5 form {
+        width: 100%;
+        max-width: 560px;
+    }
+    .block5-text h1 {
+        font-size: 34px;
+    }
+
+    /* Контакты */
+    .block6-info {
+        flex-direction: column;
+    }
+    .block6-text {
+        width: 100%;
+    }
+    .block6-map {
+        width: 100%;
+        min-height: 360px;
+    }
+
+    /* Футер */
+    .foot {
+        flex-direction: column;
+    }
+    .f1 {
+        width: 100%;
+    }
+    .kopi {
+        flex-direction: column;
+        gap: 10px;
+    }
+}
+
+@media (max-width: 768px) {
+    .main-container {
+        padding: 0 16px;
+    }
+
+    /* Заголовки */
+    .title {
+        font-size: 30px;
+        padding-top: 60px;
+    }
+
+    /* Хедер */
+    .header {
+        position: fixed;
+    }
+    header {
+        flex-wrap: wrap;
+        gap: 12px;
+        padding: 12px 0;
+    }
+    .logo {
+        width: 110px;
+    }
+    nav {
+        order: 3;
+        width: 100%;
+        justify-content: space-between;
+        gap: 8px;
+        flex-wrap: wrap;
+        padding-top: 8px;
+        border-top: 1px solid #1e3b2c22;
+    }
+    nav a {
+        font-size: 14px;
+        padding: 6px 0;
+    }
+    .tel {
+        font-size: 15px;
+    }
+    .header-icon a {
+        width: 38px;
+        height: 38px;
+        padding: 8px;
+    }
+
+    /* Баннер */
+    .banner {
+        height: auto;
+        min-height: 620px;
+        padding-bottom: 60px;
+    }
+    .main-banner {
+        padding-top: 200px;
+        width: 100%;
+    }
+    .main-banner h1 {
+        font-size: 34px;
+    }
+    .main-banner p {
+        font-size: 16px;
+        width: 100%;
+    }
+    .banner-btns {
+        flex-wrap: wrap;
+        width: 100%;
+    }
+    .banner-btn1,
+    .banner-btn2 {
+        font-size: 16px;
+        padding: 13px 24px;
+        flex: 1 1 auto;
+        text-align: center;
+    }
+
+    /* Кнопка вверх */
+    .up {
+        width: 46px;
+        height: 46px;
+        right: 20px;
+        bottom: 20px;
+        font-size: 22px;
+    }
+
+    /* Преимущества */
+    .block1,
+    .block2 {
+        gap: 30px;
+        padding-bottom: 70px;
+    }
+    .block1-card {
+        padding: 24px;
+    }
+    .block1-num b {
+        font-size: 38px;
+    }
+    .block1-card h1 {
+        font-size: 20px;
+    }
+
+    /* Каталог */
+    .block2-filter button,
+    #active {
+        font-size: 14px;
+        padding: 7px 16px;
+    }
+    .block2-cad {
+        width: 100%;
+    }
+    .cad-text p {
+        font-size: 18px;
+    }
+    .cad-text h3 {
+        font-size: 22px;
+    }
+
+    /* Партнёры */
+    .block3-bgc {
+        padding-bottom: 70px;
+    }
+    .block3-card {
+        width: calc(50% - 10px);
+        height: 80px;
+    }
+    .block3-card img {
+        height: 40px;
+    }
+
+    /* Отзывы */
+    .block4-bgc {
+        padding-bottom: 80px;
+    }
+    .review {
+        padding: 50px 30px 70px;
+        gap: 18px;
+    }
+    .review p {
+        font-size: 16px;
+        width: 100%;
+    }
+    .review::before {
+        font-size: 70px;
+        top: 0;
+    }
+    .stars {
+        font-size: 20px;
+        letter-spacing: 3px;
+    }
+    .review-user img {
+        width: 54px;
+        height: 54px;
+    }
+    .review-user h2 {
+        font-size: 16px;
+    }
+    .arrow {
+        width: 38px;
+        height: 38px;
+        font-size: 18px;
+        top: 50%;
+        transform: translateY(-50%);
+    }
+    .prev {
+        left: 10px;
+    }
+    .next {
+        right: 10px;
+    }
+    .slider-nav {
+        bottom: 20px;
+    }
+
+    /* Форма */
+    .block5-bgc {
+        box-shadow: inset 200px -200px 300px 10px #00000066;
+    }
+    .block5 {
+        padding: 60px 0;
+        gap: 24px;
+    }
+    .block5-text {
+        padding: 26px;
+        gap: 18px;
+    }
+    .block5-text h1 {
+        font-size: 26px;
+    }
+    .block5-text p {
+        font-size: 16px;
+    }
+    .block5 form {
+        padding: 26px;
+        gap: 16px;
+    }
+
+    /* Контакты */
+    .block6 {
+        padding-bottom: 80px;
+        gap: 24px;
+    }
+    .block6-card {
+        padding: 14px 16px;
+        gap: 14px;
+    }
+    .block6-card img {
+        width: 42px;
+        height: 42px;
+        padding: 10px;
+    }
+    .block6-card p,
+    .block6-card a {
+        font-size: 15px;
+    }
+    .block6-map {
+        min-height: 280px;
+    }
+
+    /* Футер */
+    footer {
+        padding: 60px 0 30px;
+        gap: 36px;
+    }
+    .foot {
+        gap: 30px;
+    }
+    .logofooter {
+        width: 150px;
+    }
+    .foot h1 {
+        font-size: 18px;
+    }
+}
+
+
+/* ---------- 480px (маленькие телефоны) ---------- */
+@media (max-width: 480px) {
+    .main-container {
+        padding: 0 14px;
+    }
+
+    .title {
+        font-size: 26px;
+        padding-top: 50px;
+    }
+
+    /* Хедер */
+    .logo {
+        width: 90px;
+    }
+    nav a {
+        font-size: 13px;
+    }
+    .tel {
+        font-size: 14px;
+    }
+    .header-icon {
+        gap: 4px;
+    }
+    .header-icon a {
+        width: 34px;
+        height: 34px;
+        padding: 7px;
+    }
+
+    /* Баннер */
+    .banner {
+        min-height: 560px;
+    }
+    .main-banner {
+        padding-top: 180px;
+        gap: 16px;
+    }
+    .main-banner h1 {
+        font-size: 28px;
+    }
+    .main-banner p {
+        font-size: 15px;
+        line-height: 160%;
+    }
+    .banner-btn1,
+    .banner-btn2 {
+        font-size: 15px;
+        padding: 12px 18px;
+        width: 100%;
+        flex: none;
+    }
+    .banner-btns {
+        gap: 12px;
+    }
+
+    /* Преимущества */
+    .block1-card {
+        padding: 20px;
+    }
+    .block1-num {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 4px;
+    }
+    .block1-num b {
+        font-size: 34px;
+    }
+    .block1-card h1 {
+        font-size: 18px;
+    }
+    .block1-card p {
+        font-size: 14px;
+    }
+
+    /* Каталог */
+    .block2-filter {
+        gap: 8px;
+    }
+    .block2-filter button,
+    #active {
+        font-size: 13px;
+        padding: 6px 12px;
+    }
+    .cad-text {
+        padding: 0 16px;
+    }
+    .cad-text p {
+        font-size: 17px;
+    }
+    .cad-text h2 {
+        font-size: 14px;
+    }
+    .cad-text h3 {
+        font-size: 20px;
+    }
+    .block2-btn {
+        margin: 0 16px;
+        padding: 11px 16px;
+    }
+
+    /* Партнёры */
+    .block3-card {
+        height: 70px;
+    }
+    .block3-card img {
+        height: 32px;
+    }
+
+    /* Отзывы */
+    .review {
+        padding: 44px 18px 70px;
+    }
+    .review p {
+        font-size: 14px;
+        line-height: 1.6;
+    }
+    .review::before {
+        font-size: 56px;
+    }
+    .review-user {
+        gap: 12px;
+    }
+    .review-user img {
+        width: 46px;
+        height: 46px;
+    }
+    .review-user h2 {
+        font-size: 14px;
+    }
+    .review-user span {
+        font-size: 12px;
+    }
+    .arrow {
+        width: 32px;
+        height: 32px;
+        font-size: 15px;
+    }
+    .prev {
+        left: 6px;
+    }
+    .next {
+        right: 6px;
+    }
+    .slider-nav label {
+        width: 10px;
+        height: 10px;
+    }
+    #r1:checked~.slider-nav label:nth-child(1),
+    #r2:checked~.slider-nav label:nth-child(2),
+    #r3:checked~.slider-nav label:nth-child(3),
+    #r4:checked~.slider-nav label:nth-child(4) {
+        width: 24px;
+    }
+
+    /* Форма */
+    .block5-text,
+    .block5 form {
+        padding: 20px;
+    }
+    .block5-text h1 {
+        font-size: 22px;
+    }
+    .block5-text p {
+        font-size: 14px;
+    }
+    .min-form label {
+        font-size: 14px;
+    }
+    .min-form input {
+        padding: 10px 12px;
+        font-size: 14px;
+    }
+    .mini-form label,
+    .mini-form a {
+        font-size: 12px;
+    }
+    .block5 button {
+        font-size: 15px;
+        padding: 12px 16px;
+    }
+
+    /* Контакты */
+    .block6-card {
+        padding: 12px 14px;
+        gap: 12px;
+    }
+    .block6-card img {
+        width: 38px;
+        height: 38px;
+        padding: 9px;
+    }
+    .block6-card span {
+        font-size: 12px;
+    }
+    .block6-card p,
+    .block6-card a {
+        font-size: 14px;
+    }
+    .block6-map {
+        min-height: 220px;
+    }
+
+    /* Футер */
+    footer {
+        padding: 50px 0 24px;
+        gap: 30px;
+    }
+    .logofooter {
+        width: 130px;
+    }
+    .foot h1 {
+        font-size: 16px;
+    }
+    .foot a,
+    .foot-name {
+        font-size: 13px;
+    }
+    .kopi p {
+        font-size: 12px;
+    }
+}
